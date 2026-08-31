@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-ink-900 antialiased;
+}
+
+::selection {
+  @apply bg-brand-600/20;
+}
+
+.animate-fade-in {
+  animation-fill-mode: both;
+}
+
+.skeleton-shimmer {
+  background-image: linear-gradient(
+    100deg,
+    theme("colors.ink.100") 30%,
+    theme("colors.ink.50") 50%,
+    theme("colors.ink.100") 70%
+  );
+  background-size: 200% 100%;
+}
